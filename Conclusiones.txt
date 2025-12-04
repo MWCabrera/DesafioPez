@@ -1,0 +1,10 @@
+El método de Euler es más simple y rápido, pero
+tiene baja precisión. En cambio, el método de Heun,
+aunque requiere el doble de evaluaciones por paso,
+mejora notablemente la, ofreciendo resultados mucho
+más cercanos a la solución real con el mismo tamaño
+de paso. Por lo tanto, Euler es útil para 
+introducción o cálculos rápidos, mientras que Heun
+es preferible en aplicaciones prácticas donde se
+necesita mayor exactitud sin reducir excesivamente
+el paso.
